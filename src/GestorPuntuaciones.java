@@ -3,6 +3,9 @@ import java.util.Scanner;
 
 public class GestorPuntuaciones {
     public static void main(String[] args) {
+
+        // Proyecto de gestión de puntuaciones
+
         var random = new Random();
         var scanner = new Scanner(System.in);
         System.out.println();
